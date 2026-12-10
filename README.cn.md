@@ -14,12 +14,12 @@ x install nginx
 
 ## 代码洞察
 
-合计: **221,106** 行代码（覆盖前 5 种语言、共 **420** 个文件）。
+合计: **221,390** 行代码（覆盖前 5 种语言、共 **420** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| C | 176,010 | 6,574 | 59,072 | 268 |
-| Xml | 31,915 | 0 | 1,077 | 2 |
+| C | 176,146 | 6,576 | 59,117 | 268 |
+| Xml | 32,063 | 0 | 1,092 | 2 |
 | CHeader | 10,650 | 1,113 | 5,058 | 142 |
 | VimScript | 1,980 | 4 | 8 | 4 |
 | Perl | 179 | 38 | 64 | 4 |
@@ -42,37 +42,37 @@ x install nginx
 
 ## 发布
 
-- **最新版本**: `release-1.30.8` (2026-11-23)
-- **最近提交**: 2026-11-27
+- **最新版本**: `release-1.30.9` (2026-12-09)
+- **最近提交**: 2026-12-10
 - **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 34,447 · **Fork**: 8,577 · **开放 issue**: 703 · **贡献者**: 133
+- **Star**: 34,458 · **Fork**: 8,582 · **开放 issue**: 713 · **贡献者**: 134
 
 ## 累计统计
 
-- **发布数**: 38 · **已合并 PR**: 346 · **开放 PR**: 363 · **已关闭 issue**: 539 · **开放 issue**: 164 · **提交数**: 8827
+- **发布数**: 40 · **已合并 PR**: 348 · **开放 PR**: 367 · **已关闭 issue**: 540 · **开放 issue**: 173 · **提交数**: 8838
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 4 | 6 | 82 | 11 | 23 | 6 |
-| last60d | 2026-10-10 | 7 | 31 | 140 | 26 | 31 | 43 |
-| 90d | 2026-09-10 | 9 | 49 | 163 | 34 | 40 | 86 |
-| last180d | 2026-06-12 | 15 | 112 | 240 | 80 | 74 | 175 |
-| 360d | 2025-12-14 | 27 | 211 | 297 | 165 | 115 | 317 |
-| last720d | 2024-12-19 | 36 | 304 | 350 | 413 | 149 | 509 |
+| 30d | 2026-11-10 | 6 | 6 | 83 | 11 | 31 | 0 |
+| last60d | 2026-10-11 | 9 | 33 | 144 | 27 | 40 | 0 |
+| 90d | 2026-09-11 | 11 | 50 | 166 | 35 | 49 | 0 |
+| last180d | 2026-06-13 | 17 | 114 | 244 | 80 | 83 | 0 |
+| 360d | 2025-12-15 | 29 | 212 | 301 | 164 | 124 | 0 |
+| last720d | 2024-12-20 | 38 | 306 | 354 | 413 | 157 | 520 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [nginx-1.31.10.tar.gz](https://github.com/nginx/nginx/releases/download/release-1.31.10/nginx-1.31.10.tar.gz) | 1.3 MiB | `native/unknown` |
-| [nginx-1.31.10.tar.gz.asc](https://github.com/nginx/nginx/releases/download/release-1.31.10/nginx-1.31.10.tar.gz.asc) | 898 B | `other` |
-| [nginx-1.31.10.zip](https://github.com/nginx/nginx/releases/download/release-1.31.10/nginx-1.31.10.zip) | 2.7 MiB | `other` |
-| [nginx-1.31.10.zip.asc](https://github.com/nginx/nginx/releases/download/release-1.31.10/nginx-1.31.10.zip.asc) | 898 B | `other` |
+| [nginx-1.31.11.tar.gz](https://github.com/nginx/nginx/releases/download/release-1.31.11/nginx-1.31.11.tar.gz) | 1.3 MiB | `native/unknown` |
+| [nginx-1.31.11.tar.gz.asc](https://github.com/nginx/nginx/releases/download/release-1.31.11/nginx-1.31.11.tar.gz.asc) | 862 B | `other` |
+| [nginx-1.31.11.zip](https://github.com/nginx/nginx/releases/download/release-1.31.11/nginx-1.31.11.zip) | 2.7 MiB | `other` |
+| [nginx-1.31.11.zip.asc](https://github.com/nginx/nginx/releases/download/release-1.31.11/nginx-1.31.11.zip.asc) | 862 B | `other` |
 
 ## 改进这些数据
 
@@ -83,4 +83,4 @@ nginx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261209.yml` · 2026-12-09T11:58:33Z._
+_数据快照: `data/card/261210.yml` · 2026-12-10T16:28:35Z._
