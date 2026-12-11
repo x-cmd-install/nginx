@@ -14,11 +14,11 @@ x install nginx
 
 ## Code insight
 
-Total: **221,390** lines of code across **420** files in the top 5 languages.
+Total: **221,392** lines of code across **420** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 176,146 | 6,576 | 59,117 | 268 |
+| C | 176,148 | 6,576 | 59,118 | 268 |
 | Xml | 32,063 | 0 | 1,092 | 2 |
 | CHeader | 10,650 | 1,113 | 5,058 | 142 |
 | VimScript | 1,980 | 4 | 8 | 4 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,458 · **Forks**: 8,582 · **Open issues**: 713 · **Contributors**: 134
+- **Stars**: 34,465 · **Forks**: 8,584 · **Open issues**: 709 · **Contributors**: 134
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 348 · **Open PRs**: 367 · **Closed issues**: 540 · **Open issues**: 173 · **Commits**: 8838
+- **Releases**: 40 · **Merged PRs**: 349 · **Open PRs**: 369 · **Closed issues**: 541 · **Open issues**: 168 · **Commits**: 8839
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 6 | 6 | 83 | 11 | 31 | 0 |
-| last60d | 2026-10-11 | 9 | 33 | 144 | 27 | 40 | 0 |
-| 90d | 2026-09-11 | 11 | 50 | 166 | 35 | 49 | 0 |
-| last180d | 2026-06-13 | 17 | 114 | 244 | 80 | 83 | 0 |
-| 360d | 2025-12-15 | 29 | 212 | 301 | 164 | 124 | 0 |
-| last720d | 2024-12-20 | 38 | 306 | 354 | 413 | 157 | 520 |
+| 30d | 2026-11-11 | 6 | 6 | 82 | 12 | 25 | 16 |
+| last60d | 2026-10-12 | 9 | 33 | 144 | 26 | 35 | 55 |
+| 90d | 2026-09-12 | 11 | 51 | 166 | 36 | 44 | 98 |
+| last180d | 2026-06-14 | 17 | 115 | 246 | 81 | 78 | 187 |
+| 360d | 2025-12-16 | 29 | 212 | 303 | 165 | 119 | 329 |
+| last720d | 2024-12-21 | 38 | 307 | 356 | 414 | 152 | 521 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for nginx lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:28:34Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:51:28Z._
