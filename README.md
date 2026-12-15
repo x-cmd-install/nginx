@@ -14,13 +14,13 @@ x install nginx
 
 ## Code insight
 
-Total: **221,386** lines of code across **420** files in the top 5 languages.
+Total: **221,415** lines of code across **420** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 176,142 | 6,576 | 59,117 | 268 |
+| C | 176,170 | 6,593 | 59,124 | 268 |
 | Xml | 32,063 | 0 | 1,092 | 2 |
-| CHeader | 10,650 | 1,113 | 5,058 | 142 |
+| CHeader | 10,651 | 1,113 | 5,058 | 142 |
 | VimScript | 1,980 | 4 | 8 | 4 |
 | Perl | 179 | 38 | 64 | 4 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `release-1.30.9` (2026-12-09)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 34,503 · **Forks**: 8,567 · **Open issues**: 719 · **Contributors**: 135
+- **Stars**: 34,501 · **Forks**: 8,555 · **Open issues**: 721 · **Contributors**: 135
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 351 · **Open PRs**: 372 · **Closed issues**: 544 · **Open issues**: 175 · **Commits**: 8842
+- **Releases**: 40 · **Merged PRs**: 353 · **Open PRs**: 376 · **Closed issues**: 545 · **Open issues**: 176 · **Commits**: 8844
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 6 | 7 | 75 | 13 | 30 | 12 |
-| last60d | 2026-10-15 | 7 | 34 | 144 | 29 | 41 | 49 |
-| 90d | 2026-09-15 | 11 | 50 | 168 | 39 | 50 | 93 |
-| last180d | 2026-06-17 | 17 | 112 | 248 | 78 | 85 | 180 |
-| 360d | 2025-12-19 | 29 | 214 | 304 | 166 | 125 | 329 |
-| last720d | 2024-12-24 | 38 | 307 | 359 | 414 | 159 | 523 |
+| 30d | 2026-11-15 | 6 | 7 | 80 | 13 | 32 | 13 |
+| last60d | 2026-10-16 | 7 | 35 | 149 | 29 | 42 | 51 |
+| 90d | 2026-09-16 | 9 | 50 | 173 | 39 | 52 | 95 |
+| last180d | 2026-06-18 | 15 | 113 | 252 | 77 | 87 | 182 |
+| 360d | 2025-12-20 | 29 | 215 | 309 | 166 | 127 | 331 |
+| last720d | 2024-12-25 | 38 | 309 | 363 | 414 | 161 | 525 |
 
 ## Release assets
 
@@ -74,6 +74,25 @@ Lowest-scoring checks:
 | [nginx-1.31.11.zip](https://github.com/nginx/nginx/releases/download/release-1.31.11/nginx-1.31.11.zip) | 2.7 MiB | `other` |
 | [nginx-1.31.11.zip.asc](https://github.com/nginx/nginx/releases/download/release-1.31.11/nginx-1.31.11.zip.asc) | 862 B | `other` |
 
+## Distribution status
+
+Reported by **1159** distros on [repology.org](https://repology.org/project/nginx). **34** are ✅ on the latest upstream release, **774** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.30.6` | ⚠️ outdated |
+| Debian 14 | `1.30.6` | ⚠️ outdated |
+| Debian 13 | `1.26.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.28.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.24.0` | ⚠️ outdated |
+| Arch | `1.30.9` | 🪦 legacy |
+| Homebrew | `1.31.11` | ✅ latest |
+| Fedora rawhide | `1.30.9` | ⚠️ outdated |
+| Nix unstable | `1.30.9` | 🪦 legacy |
+| Void | `1.30.8` | ⚠️ outdated |
+| Alpine edge | `1.30.9` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.31.10` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for nginx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nginx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +102,4 @@ Install metadata for nginx lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:51:07Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:08:19Z._
