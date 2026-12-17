@@ -48,22 +48,22 @@ x install nginx
 
 ## 流行度
 
-- **Star**: 34,501 · **Fork**: 8,555 · **开放 issue**: 721 · **贡献者**: 135
+- **Star**: 34,515 · **Fork**: 8,533 · **开放 issue**: 722 · **贡献者**: 135
 
 ## 累计统计
 
-- **发布数**: 40 · **已合并 PR**: 353 · **开放 PR**: 376 · **已关闭 issue**: 545 · **开放 issue**: 176 · **提交数**: 8844
+- **发布数**: 40 · **已合并 PR**: 353 · **开放 PR**: 377 · **已关闭 issue**: 546 · **开放 issue**: 176 · **提交数**: 8844
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 6 | 7 | 80 | 13 | 32 | 13 |
-| last60d | 2026-10-16 | 7 | 35 | 149 | 29 | 42 | 51 |
-| 90d | 2026-09-16 | 9 | 50 | 173 | 39 | 52 | 95 |
-| last180d | 2026-06-18 | 15 | 113 | 252 | 77 | 87 | 182 |
-| 360d | 2025-12-20 | 29 | 215 | 309 | 166 | 127 | 331 |
-| last720d | 2024-12-25 | 38 | 309 | 363 | 414 | 161 | 525 |
+| 30d | 2026-11-17 | 6 | 7 | 77 | 10 | 31 | 0 |
+| last60d | 2026-10-18 | 7 | 35 | 148 | 28 | 42 | 0 |
+| 90d | 2026-09-18 | 9 | 49 | 172 | 40 | 52 | 0 |
+| last180d | 2026-06-20 | 15 | 113 | 253 | 77 | 87 | 0 |
+| 360d | 2025-12-22 | 29 | 214 | 310 | 166 | 127 | 0 |
+| last720d | 2024-12-27 | 38 | 307 | 364 | 413 | 161 | 524 |
 
 ## Release 资产
 
@@ -74,25 +74,6 @@ x install nginx
 | [nginx-1.31.11.zip](https://github.com/nginx/nginx/releases/download/release-1.31.11/nginx-1.31.11.zip) | 2.7 MiB | `other` |
 | [nginx-1.31.11.zip.asc](https://github.com/nginx/nginx/releases/download/release-1.31.11/nginx-1.31.11.zip.asc) | 862 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/nginx) 上共有 **1159** 个发行版报告此项目。**34** 个 ✅ 已是最新上游版本，**774** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.30.6` | ⚠️ outdated |
-| Debian 14 | `1.30.6` | ⚠️ outdated |
-| Debian 13 | `1.26.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.28.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.24.0` | ⚠️ outdated |
-| Arch | `1.30.9` | 🪦 legacy |
-| Homebrew | `1.31.11` | ✅ latest |
-| Fedora rawhide | `1.30.9` | ⚠️ outdated |
-| Nix unstable | `1.30.9` | 🪦 legacy |
-| Void | `1.30.8` | ⚠️ outdated |
-| Alpine edge | `1.30.9` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.31.10` | ⚠️ outdated |
-
 ## 改进这些数据
 
 nginx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `nginx` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -102,4 +83,4 @@ nginx 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T21:08:20Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T09:27:52Z._

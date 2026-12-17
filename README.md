@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,501 · **Forks**: 8,555 · **Open issues**: 721 · **Contributors**: 135
+- **Stars**: 34,515 · **Forks**: 8,533 · **Open issues**: 722 · **Contributors**: 135
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 353 · **Open PRs**: 376 · **Closed issues**: 545 · **Open issues**: 176 · **Commits**: 8844
+- **Releases**: 40 · **Merged PRs**: 353 · **Open PRs**: 377 · **Closed issues**: 546 · **Open issues**: 176 · **Commits**: 8844
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 6 | 7 | 80 | 13 | 32 | 13 |
-| last60d | 2026-10-16 | 7 | 35 | 149 | 29 | 42 | 51 |
-| 90d | 2026-09-16 | 9 | 50 | 173 | 39 | 52 | 95 |
-| last180d | 2026-06-18 | 15 | 113 | 252 | 77 | 87 | 182 |
-| 360d | 2025-12-20 | 29 | 215 | 309 | 166 | 127 | 331 |
-| last720d | 2024-12-25 | 38 | 309 | 363 | 414 | 161 | 525 |
+| 30d | 2026-11-17 | 6 | 7 | 77 | 10 | 31 | 0 |
+| last60d | 2026-10-18 | 7 | 35 | 148 | 28 | 42 | 0 |
+| 90d | 2026-09-18 | 9 | 49 | 172 | 40 | 52 | 0 |
+| last180d | 2026-06-20 | 15 | 113 | 253 | 77 | 87 | 0 |
+| 360d | 2025-12-22 | 29 | 214 | 310 | 166 | 127 | 0 |
+| last720d | 2024-12-27 | 38 | 307 | 364 | 413 | 161 | 524 |
 
 ## Release assets
 
@@ -74,25 +74,6 @@ Lowest-scoring checks:
 | [nginx-1.31.11.zip](https://github.com/nginx/nginx/releases/download/release-1.31.11/nginx-1.31.11.zip) | 2.7 MiB | `other` |
 | [nginx-1.31.11.zip.asc](https://github.com/nginx/nginx/releases/download/release-1.31.11/nginx-1.31.11.zip.asc) | 862 B | `other` |
 
-## Distribution status
-
-Reported by **1159** distros on [repology.org](https://repology.org/project/nginx). **34** are ✅ on the latest upstream release, **774** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.30.6` | ⚠️ outdated |
-| Debian 14 | `1.30.6` | ⚠️ outdated |
-| Debian 13 | `1.26.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.28.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.24.0` | ⚠️ outdated |
-| Arch | `1.30.9` | 🪦 legacy |
-| Homebrew | `1.31.11` | ✅ latest |
-| Fedora rawhide | `1.30.9` | ⚠️ outdated |
-| Nix unstable | `1.30.9` | 🪦 legacy |
-| Void | `1.30.8` | ⚠️ outdated |
-| Alpine edge | `1.30.9` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.31.10` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for nginx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nginx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +83,4 @@ Install metadata for nginx lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:08:19Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:27:50Z._
