@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,520 · **Forks**: 8,534 · **Open issues**: 722 · **Contributors**: 136
+- **Stars**: 34,530 · **Forks**: 8,537 · **Open issues**: 723 · **Contributors**: 136
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 359 · **Open PRs**: 377 · **Closed issues**: 546 · **Open issues**: 176 · **Commits**: 8853
+- **Releases**: 40 · **Merged PRs**: 359 · **Open PRs**: 382 · **Closed issues**: 546 · **Open issues**: 177 · **Commits**: 8853
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 6 | 7 | 80 | 10 | 30 | 16 |
-| last60d | 2026-10-19 | 7 | 33 | 148 | 28 | 42 | 54 |
-| 90d | 2026-09-19 | 9 | 53 | 173 | 40 | 51 | 99 |
-| last180d | 2026-06-21 | 15 | 117 | 253 | 77 | 87 | 189 |
-| 360d | 2025-12-23 | 29 | 218 | 310 | 164 | 127 | 338 |
-| last720d | 2024-12-28 | 38 | 313 | 364 | 413 | 161 | 532 |
+| 30d | 2026-11-19 | 4 | 7 | 84 | 10 | 31 | 16 |
+| last60d | 2026-10-20 | 7 | 27 | 137 | 28 | 43 | 54 |
+| 90d | 2026-09-20 | 9 | 53 | 178 | 40 | 51 | 99 |
+| last180d | 2026-06-22 | 15 | 116 | 257 | 75 | 88 | 189 |
+| 360d | 2025-12-24 | 28 | 217 | 315 | 164 | 128 | 338 |
+| last720d | 2024-12-29 | 38 | 313 | 369 | 413 | 162 | 532 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for nginx lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:57:49Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:40:20Z._
