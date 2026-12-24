@@ -14,13 +14,13 @@ x install nginx
 
 ## Code insight
 
-Total: **221,424** lines of code across **420** files in the top 5 languages.
+Total: **221,482** lines of code across **420** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 176,183 | 6,584 | 59,132 | 268 |
+| C | 176,238 | 6,590 | 59,152 | 268 |
 | Xml | 32,063 | 0 | 1,092 | 2 |
-| CHeader | 10,647 | 1,113 | 5,057 | 142 |
+| CHeader | 10,650 | 1,113 | 5,058 | 142 |
 | VimScript | 1,980 | 4 | 8 | 4 |
 | Perl | 179 | 38 | 64 | 4 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `release-1.30.9` (2026-12-09)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 34,595 · **Forks**: 8,451 · **Open issues**: 729 · **Contributors**: 136
+- **Stars**: 34,615 · **Forks**: 8,434 · **Open issues**: 732 · **Contributors**: 138
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 363 · **Open PRs**: 386 · **Closed issues**: 551 · **Open issues**: 178 · **Commits**: 8858
+- **Releases**: 40 · **Merged PRs**: 365 · **Open PRs**: 386 · **Closed issues**: 554 · **Open issues**: 178 · **Commits**: 8862
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 4 | 10 | 82 | 11 | 32 | 13 |
-| last60d | 2026-10-24 | 6 | 24 | 141 | 28 | 46 | 50 |
-| 90d | 2026-09-24 | 9 | 56 | 181 | 40 | 51 | 92 |
-| last180d | 2026-06-26 | 15 | 120 | 258 | 72 | 86 | 187 |
-| 360d | 2025-12-28 | 28 | 221 | 318 | 168 | 130 | 340 |
-| last720d | 2025-01-02 | 38 | 317 | 372 | 415 | 163 | 537 |
+| 30d | 2026-11-24 | 2 | 10 | 82 | 11 | 33 | 15 |
+| last60d | 2026-10-25 | 6 | 25 | 141 | 29 | 47 | 54 |
+| 90d | 2026-09-25 | 9 | 57 | 180 | 42 | 52 | 96 |
+| last180d | 2026-06-27 | 15 | 122 | 257 | 74 | 87 | 191 |
+| 360d | 2025-12-29 | 28 | 223 | 318 | 168 | 131 | 344 |
+| last720d | 2025-01-03 | 38 | 319 | 372 | 416 | 163 | 541 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for nginx lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:31:43Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:39:08Z._
