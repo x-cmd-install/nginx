@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `release-1.30.9` (2026-12-09)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-25
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 34,615 · **Forks**: 8,434 · **Open issues**: 732 · **Contributors**: 138
+- **Stars**: 34,654 · **Forks**: 8,438 · **Open issues**: 733 · **Contributors**: 138
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 365 · **Open PRs**: 386 · **Closed issues**: 554 · **Open issues**: 178 · **Commits**: 8862
+- **Releases**: 40 · **Merged PRs**: 366 · **Open PRs**: 396 · **Closed issues**: 554 · **Open issues**: 179 · **Commits**: 8863
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 10 | 82 | 11 | 33 | 15 |
-| last60d | 2026-10-25 | 6 | 25 | 141 | 29 | 47 | 54 |
-| 90d | 2026-09-25 | 9 | 57 | 180 | 42 | 52 | 96 |
-| last180d | 2026-06-27 | 15 | 122 | 257 | 74 | 87 | 191 |
-| 360d | 2025-12-29 | 28 | 223 | 318 | 168 | 131 | 344 |
-| last720d | 2025-01-03 | 38 | 319 | 372 | 416 | 163 | 541 |
+| 30d | 2026-11-26 | 2 | 8 | 80 | 8 | 33 | 16 |
+| last60d | 2026-10-27 | 6 | 23 | 148 | 27 | 48 | 55 |
+| 90d | 2026-09-27 | 9 | 58 | 190 | 40 | 53 | 97 |
+| last180d | 2026-06-29 | 15 | 122 | 267 | 74 | 88 | 192 |
+| 360d | 2025-12-31 | 28 | 224 | 328 | 167 | 132 | 345 |
+| last720d | 2025-01-05 | 38 | 320 | 382 | 416 | 164 | 542 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for nginx lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:39:08Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:27:37Z._
